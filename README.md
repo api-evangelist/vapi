@@ -72,12 +72,10 @@ Vapi is a voice AI agents platform for building, testing, and deploying real-tim
 
 Everything profiled for Vapi is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/vapi/](https://apis.io/providers/vapi/)** — or go straight to one of the APIs or properties below.
 
-### APIs (16)
+### APIs (25)
 
 - [Vapi Webhooks API](https://apis.io/apis/vapi/webhooks/) — Server- and client-side webhook events emitted by Vapi during voice sessions, including end-of-call reports, transcripts, function calls, status updates,…
 - [Vapi Analytics API](https://apis.io/apis/vapi/vapi-analytics-api/) — The Analytics API from Vapi — 1 operation(s) for analytics.
-- [Vapi Assistants API](https://apis.io/apis/vapi/vapi-assistants-api/) — The Assistants API from Vapi — 2 operation(s) for assistants.
-- [Vapi Calls API](https://apis.io/apis/vapi/vapi-calls-api/) — The Calls API from Vapi — 2 operation(s) for calls.
 - [Vapi Campaigns API](https://apis.io/apis/vapi/vapi-campaigns-api/) — The Campaigns API from Vapi — 2 operation(s) for campaigns.
 - [Vapi Chats API](https://apis.io/apis/vapi/vapi-chats-api/) — The Chats API from Vapi — 3 operation(s) for chats.
 - [Vapi Eval API](https://apis.io/apis/vapi/vapi-eval-api/) — The Eval API from Vapi — 4 operation(s) for eval.
@@ -90,6 +88,17 @@ Everything profiled for Vapi is published on APIs.io rather than in this reposit
 - [Vapi Squads API](https://apis.io/apis/vapi/vapi-squads-api/) — The Squads API from Vapi — 2 operation(s) for squads.
 - [Vapi Structured Outputs API](https://apis.io/apis/vapi/vapi-structured-outputs-api/) — The Structured Outputs API from Vapi — 3 operation(s) for structured outputs.
 - [Vapi Tools API](https://apis.io/apis/vapi/vapi-tools-api/) — The Tools API from Vapi — 2 operation(s) for tools.
+- [Vapi Assistants API](https://apis.io/apis/vapi/vapi-assistants-api/) — The Assistants API from Vapi, for assistants.
+- [Vapi Board API](https://apis.io/apis/vapi/vapi-board-api/) — The Board API from Vapi, for board.
+- [Vapi Calls API](https://apis.io/apis/vapi/vapi-calls-api/) — The Calls API from Vapi, for calls.
+- [Vapi Knowledge Bases V2 API](https://apis.io/apis/vapi/vapi-knowledge-bases-v2-api/) — The Knowledge Bases V2 API from Vapi, for knowledge bases v2.
+- [Vapi Simulation Personalities API](https://apis.io/apis/vapi/vapi-simulation-personalities-api/) — The Simulation Personalities API from Vapi, for simulation personalities.
+- [Vapi Simulation Run Items API](https://apis.io/apis/vapi/vapi-simulation-run-items-api/) — The Simulation Run Items API from Vapi, for simulation run items.
+- [Vapi Simulation Runs API](https://apis.io/apis/vapi/vapi-simulation-runs-api/) — The Simulation Runs API from Vapi, for simulation runs.
+- [Vapi Simulation Scenarios API](https://apis.io/apis/vapi/vapi-simulation-scenarios-api/) — The Simulation Scenarios API from Vapi, for simulation scenarios.
+- [Vapi Simulation Suites API](https://apis.io/apis/vapi/vapi-simulation-suites-api/) — The Simulation Suites API from Vapi, for simulation suites.
+- [Vapi Simulations API](https://apis.io/apis/vapi/vapi-simulations-api/) — The Simulations API from Vapi, for simulations.
+- [Vapi Traffic Allocations API](https://apis.io/apis/vapi/vapi-traffic-allocations-api/) — The Traffic Allocations API from Vapi, for traffic allocations.
 
 ### Published properties
 
@@ -101,7 +110,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Vapi Agentic Access](https://apis.io/agentic-access/vapi/vapi-agentic-access/)
 
-#### JSON Schema (880)
+#### JSON Schema (896)
 
 The data models the API reads and writes.
 
@@ -122,21 +131,27 @@ The data models the API reads and writes.
 - [AnthropicThinkingConfig](https://apis.io/schemas/vapi/vapi-anthropicthinkingconfig/)
 - [AnyscaleCredential](https://apis.io/schemas/vapi/vapi-anyscalecredential/)
 - [AnyscaleModel](https://apis.io/schemas/vapi/vapi-anyscalemodel/)
+- [ApiRequestTool](https://apis.io/schemas/vapi/vapi-api-request-tool/)
 - [ApiRequestTool](https://apis.io/schemas/vapi/vapi-apirequesttool/)
 - [Artifact](https://apis.io/schemas/vapi/vapi-artifact/)
 - [ArtifactPlan](https://apis.io/schemas/vapi/vapi-artifactplan/)
 - [AssemblyAICredential](https://apis.io/schemas/vapi/vapi-assemblyaicredential/)
 - [AssemblyAITranscriber](https://apis.io/schemas/vapi/vapi-assemblyaitranscriber/)
 - [Assistant](https://apis.io/schemas/vapi/vapi-assistant/)
-- [AssistantActivation](https://apis.io/schemas/vapi/vapi-assistantactivation/)
-- [AssistantCustomEndpointingRule](https://apis.io/schemas/vapi/vapi-assistantcustomendpointingrule/)
-- …and 855 more published on APIs.io
+- [AssistantSaveResponse](https://apis.io/schemas/vapi/vapi-assistant-save-response/)
+- …and 871 more published on APIs.io
 
 #### JSON Structure (1)
 
 Data models expressed in JSON Structure.
 
 - [Vapi Structure](https://apis.io/json-structure/vapi/vapi-structure/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Vapi Context](https://apis.io/jsonld/vapi/vapi-context/)
 
 #### Collections (16)
 
@@ -159,11 +174,12 @@ Postman and Open Collection request collections.
 - [Vapi Analytics Structured Outputs API](https://apis.io/collections/vapi/open-vapi-structured-outputs-api/)
 - [Vapi Analytics Tools API](https://apis.io/collections/vapi/open-vapi-tools-api/)
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Vapi — jsonschema rules](https://apis.io/rules/vapi/vapi-jsonschema-spectral-rules/)
+- [Vapi API Rules](https://apis.io/rules/vapi/vapi-rules/)
 
 #### Security (3)
 
@@ -197,23 +213,30 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://vapi.ai/)
 - [Documentation](https://docs.vapi.ai/)
+- [Getting started](https://docs.vapi.ai/chat/quickstart)
+- [API reference](https://docs.vapi.ai/api-reference/assistants/list)
+- [Changelog](https://docs.vapi.ai/whats-new)
 - [Blog](https://vapi.ai/blog)
+- [Security](https://vapi.ai/blog/category/security)
+- [Compliance](https://security.vapi.ai/)
+- [Terms of service](https://vapi.ai/terms-of-service)
+- [Privacy policy](https://vapi.ai/privacy)
 - [GitHub](https://github.com/VapiAI)
 
 ## API Evangelist rating
 
-**Kin Score 34.4** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 34.5** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
-| Contract quality | 46.8 |
-| Contract governance | 9.8 |
-| Operational transparency | 7.9 |
+| Contract quality | 51.9 |
+| Contract governance | 15.9 |
+| Operational transparency | 9.5 |
 | Developer ergonomics | 23.8 |
-| Access clarity | 36.8 |
+| Access clarity | 29.8 |
 
-**Agent readiness 17.9** — agent-aware
+**Agent readiness 22.1** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -224,7 +247,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
-| OpenAPI Examples | — |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -236,8 +259,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 13.3** — Telecommunications
+**Regulatory alignment 8.6** — Telecommunications
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/vapi/](https://apis.io/providers/vapi/).
 
