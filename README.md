@@ -110,7 +110,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Vapi Agentic Access](https://apis.io/agentic-access/vapi/vapi-agentic-access/)
 
-#### JSON Schema (896)
+#### JSON Schema (930)
 
 The data models the API reads and writes.
 
@@ -139,7 +139,7 @@ The data models the API reads and writes.
 - [AssemblyAITranscriber](https://apis.io/schemas/vapi/vapi-assemblyaitranscriber/)
 - [Assistant](https://apis.io/schemas/vapi/vapi-assistant/)
 - [AssistantSaveResponse](https://apis.io/schemas/vapi/vapi-assistant-save-response/)
-- …and 871 more published on APIs.io
+- …and 905 more published on APIs.io
 
 #### JSON Structure (1)
 
